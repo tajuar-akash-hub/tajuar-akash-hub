@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:004D99,100:36BCF7&height=140&section=header" width="100%"/>
+
 <div align="center">
 
 # Mahir Tajuar Akash
@@ -5,6 +7,11 @@
 ### 🤖 Machine Learning Engineer
 
 **MLOps · AIOps · DataOps · RAG Systems · Bengali NLP**
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=26&pause=1000&color=004D99&center=true&vCenter=true&width=800&lines=Hi+%F0%9F%91%8B+I'm+Mahir+Tajuar+Akash;Machine+Learning+Engineer;Building+Production-Ready+AI+Systems" alt="Typing SVG" />
+
+<img src="https://komarev.com/ghpvc/?username=tajuar-akash-hub&style=for-the-badge&color=004D99" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/tajuar-akash-hub?style=for-the-badge&color=004D99" alt="Followers"/>
 
 <br/>
 
@@ -27,6 +34,63 @@
 > | 🏆 **Latest win** | Problem Setter & Judge — **MU CSE FEST 2026** |
 > | ⭐ **Best result** | ~90% accuracy — Bengali hate speech detection with BanglaBERT |
 > | ✉️ **Reach me** | tajuar.akash@gmail.com · +8801905293360 |
+
+---
+
+## 👨‍💻 About Me
+
+I'm **Mahir Tajuar Akash**, a **Machine Learning Engineer at Poridhi.io**, specializing in building **production-ready, scalable, and reliable ML systems**.
+
+My work spans the **end-to-end ML lifecycle** — data engineering → model development → deployment → monitoring — and the cloud infrastructure that holds it all together.
+
+- ☁️ Cloud-native architectures on **AWS**
+- 🐳 Containerization with **Docker**
+- ⚙️ **CI/CD** pipelines and platform automation
+- 🧠 Productionizing **LLMs and RAG systems**
+- 🎓 **AI/ML mentor** — teaching from the fundamentals up, connecting theory with real implementation
+
+---
+
+## 🎯 What I Do
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 ML Engineering
+- Designing, training, and deploying ML models
+- Building **RAG systems** and LLM-powered applications
+- End-to-end lifecycle: data → model → deploy → monitor
+
+</td>
+<td width="50%" valign="top">
+
+### ☁️ Cloud & MLOps
+- AWS infrastructure for ML workloads
+- Docker and containerized ML services
+- CI/CD and platform automation
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📊 DataOps
+- Reliable data pipelines
+- Data versioning with **DVC**
+- Experiment tracking with **MLflow**
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 Teaching & Mentoring
+- Python, ML, DL, NLP, Transformers
+- LLMs, model deployment, MLOps
+- Practical, fundamentals-first approach
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -90,6 +154,22 @@
 
 ---
 
+---
+
+## 🎓 Teaching & Mentoring
+
+- 🐍 **Python** Programming
+- 🧠 **Machine Learning & Deep Learning**
+- 📚 **NLP, Transformers & LLMs**
+- 🚀 **Model Deployment** (FastAPI, Docker)
+- ☁️ **AWS & MLOps** Fundamentals
+
+> My teaching philosophy: **master the fundamentals first, then connect them to real-world systems.**
+
+> 🚀 **Goal:** Build ML systems that aren't just **accurate**, but also **deployable, reproducible, observable, scalable, and maintainable in production.**
+
+---
+
 ## 🚀 Featured Projects
 
 ### 🛡️ BanglaGuard AI — Bengali Hate Speech Detection Using Transformers
@@ -139,14 +219,35 @@
 
 ---
 
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=tajuar-akash-hub&show_icons=true&theme=tokyonight&count_private=true&include_all_commits=true&hide_border=true" alt="GitHub Stats" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tajuar-akash-hub&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165"/>
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=tajuar-akash-hub&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+</div>
+
+---
+
 <div align="center">
 
 ### 📬 Let's Connect
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-004D99?style=for-the-badge)](https://tajuar-akash-portfolio.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mahir-tajuar-akash)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/tajuar.akash.programmer/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tajuar.akash@gmail.com)
 
 **Mahir Tajuar Akash** · Machine Learning Engineer · Cumilla, Bangladesh
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:004D99&height=110&section=footer" width="100%"/>
