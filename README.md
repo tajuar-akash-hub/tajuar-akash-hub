@@ -1,297 +1,159 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=34&pause=1000&color=36BCF7&center=true&vCenter=true&width=900&lines=Hi+%F0%9F%91%8B+I'm+Mahir+Tajuar+Akash;ML+Engineer+%C2%B7+MLOps+%C2%B7+Cloud+%26+ML+Infrastructure;Building+Production-Ready+AI+Systems" alt="Typing SVG" />
+# Mahir Tajuar Akash
+
+### 🤖 Machine Learning Engineer
+
+**MLOps · AIOps · DataOps · RAG Systems · Bengali NLP**
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=tajuar-akash-hub&style=for-the-badge&color=36BCF7" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/tajuar-akash-hub?style=for-the-badge&color=36BCF7" alt="Followers"/>
-<img src="https://img.shields.io/badge/Focus-ML%20%7C%20MLOps%20%7C%20Cloud-36BCF7?style=for-the-badge" alt="Focus"/>
-
-<br/><br/>
-
-<p>
-  <a href="https://github.com/tajuar-akash-hub"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://tajuar-akash-hub.github.io/My_portfolio/"><img src="https://img.shields.io/badge/Portfolio-FF69B4?style=for-the-badge&logo=icloud&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.facebook.com/tajuar.akash.programmer/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
-  <a href="mailto:tajuar.akash@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-004D99?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tajuar-akash-portfolio.netlify.app)
+[![GitHub](https://img.shields.io/badge/GitHub-tajuar--akash--hub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tajuar-akash-hub)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mahir-tajuar-akash)
+[![LeetCode](https://img.shields.io/badge/LeetCode-tajuar__akash-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/tajuar_akash/)
+[![Email](https://img.shields.io/badge/Email-tajuar.akash@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tajuar.akash@gmail.com)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## ⚡ The 30-Second Scan
 
-<img align="right" alt="Coding" width="380" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg"/>
-
-I'm **Mahir Tajuar Akash**, a **Machine Learning Engineer at Poridhi.io**, specializing in building **production-ready, scalable, and reliable ML systems**.
-
-My work spans the **end-to-end ML lifecycle** — from data engineering and model development, to deployment, monitoring, and the cloud infrastructure that holds it all together.
-
-Beyond ML, I actively explore the infrastructure side of AI:
-- ☁️ Cloud-native architectures on AWS
-- 🐳 Containerization with Docker & Kubernetes
-- ⚙️ CI/CD pipelines and platform automation
-- 🧠 Productionizing LLMs and RAG systems
-
-I also bring hands-on experience as an **AI/ML mentor**, where my focus is teaching concepts from the **fundamentals up** — connecting theory with real implementation.
-
-<br clear="both"/>
+> | | |
+> |---|---|
+> | 💼 **Now** | Machine Learning Engineer at **Poridhi.io** *(Aug 2026 – Present)* |
+> | 📍 **Based in** | Cumilla, Bangladesh |
+> | 🎓 **Degree** | BSc in Computer Science & Engineering — CCN University of Science and Technology *(2022 – 2026)* |
+> | 🏆 **Latest win** | Problem Setter & Judge — **MU CSE FEST 2026** |
+> | ⭐ **Best result** | ~90% accuracy — Bengali hate speech detection with BanglaBERT |
+> | ✉️ **Reach me** | tajuar.akash@gmail.com · +8801905293360 |
 
 ---
 
-## 🎯 What I Do
+## 🛠️ Skills
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 💻 Programming
+![C](https://img.shields.io/badge/C-004D99?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-004D99?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-004D99?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-004D99?style=flat-square&logo=postgresql&logoColor=white)
 
-### 🤖 ML Engineering
-- Designing, training, and deploying ML models
-- Building **RAG systems** and LLM-powered applications
-- End-to-end lifecycle: data → model → deploy → monitor
+### 🤖 Machine Learning
+`Linear Regression` · `Logistic Regression` · `Gradient Descent` · `Decision Trees` · `Random Forest` · `SVM` · `KNN` · `Naive Bayes` · `K-Means` · `PCA` · `Ensemble Learning`
 
-</td>
-<td width="50%" valign="top">
+### 🧠 Deep Learning
+`ANN` · `CNN` · `RNN` · `LSTM` · `GRU` · `Transformers` · `Transfer Learning`
 
-### ☁️ Cloud & MLOps
-- AWS infrastructure for ML workloads
-- Docker, Kubernetes, container orchestration
-- CI/CD, IaC, and platform engineering
+### 📚 Frameworks & Libraries
+![scikit-learn](https://img.shields.io/badge/scikit--learn-004D99?style=flat-square&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-004D99?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-004D99?style=flat-square&logo=keras&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-004D99?style=flat-square&logo=pytorch&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-004D99?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-004D99?style=flat-square&logo=numpy&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-004D99?style=flat-square)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### 🌐 Web Technologies
+![FastAPI](https://img.shields.io/badge/FastAPI-004D99?style=flat-square&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-004D99?style=flat-square&logo=django&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-004D99?style=flat-square&logo=streamlit&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-004D99?style=flat-square&logo=selenium&logoColor=white)
 
-### 📊 DataOps
-- Reliable data pipelines and ETL workflows
-- Data versioning (DVC), feature stores
-- Experiment tracking with MLflow
-
-</td>
-<td width="50%" valign="top">
-
-### 🎓 Teaching & Mentoring
-- Python, ML, DL, NLP, Transformers
-- LLMs, model deployment, MLOps
-- Practical, fundamentals-first approach
-
-</td>
-</tr>
-</table>
-
----
-## 🛠️ Technical Skills
-
-### 🤖 Machine Learning & AI
-
-<p>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-</p>
-
-`Machine Learning` · `Deep Learning` · `NLP` · `Transformers` · `LLMs` · `RAG` · `Fine-Tuning` · `LoRA / PEFT` · `Explainable AI`
+### ☁️ MLOps & Cloud
+![Docker](https://img.shields.io/badge/Docker-004D99?style=flat-square&logo=docker&logoColor=white)
+![DVC](https://img.shields.io/badge/DVC-004D99?style=flat-square)
+![MLflow](https://img.shields.io/badge/MLflow-004D99?style=flat-square&logo=mlflow&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-004D99?style=flat-square)
+![AWS](https://img.shields.io/badge/AWS-004D99?style=flat-square&logo=amazonaws&logoColor=white)
 
 ---
 
-### ⚙️ MLOps & DataOps
+## 💼 Experience
 
-<p>
-<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/DVC-945DD6?style=for-the-badge&logo=dvc&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gradio-FF7C00?style=for-the-badge&logo=gradio&logoColor=white"/>
-</p>
+### 🏢 Machine Learning Engineer — Poridhi.io
+📅 **August 2026 – Present**
 
-`Model Deployment` · `Experiment Tracking` · `Feature Stores` · `Model Monitoring` · `Data Pipelines` · `Model Lifecycle Management`
+- Developed hands-on **MLOps, AIOps, and DataOps** solutions involving ML deployment, CI/CD, data pipelines, monitoring, and cloud infrastructure
+- Built and deployed **containerized ML services** using Docker and cloud infrastructure
+- Worked with **ML lifecycle automation**, monitoring, and reproducible ML workflows
 
----
+### 🎓 AI/ML Engineer and Mentor · Project Co-ordinator — Phitron, Programming Hero Limited
+📅 **November 2025 – August 2026**
 
-### ☁️ Cloud & Infrastructure
+- Designed and delivered **Machine Learning, Deep Learning, and NLP** training while mentoring students on AI/ML projects
+- Conducted sessions on **MLOps, automation, and AI engineering**
 
-<p>
-<img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white"/>
-<img src="https://img.shields.io/badge/S3-FF9900?style=for-the-badge&logo=amazons3&logoColor=white"/>
-<img src="https://img.shields.io/badge/VPC-FF9900?style=for-the-badge&logo=amazonvpc&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-</p>
+### 💼 Intern, Outbound Team — Qtec Solution Limited
+📅 **August 2025 – October 2025**
 
-`AWS` · `EC2` · `VPC` · `Transit Gateway` · `S3` · `EKS` · `Kubernetes` · `Docker` · `Docker Compose` · `Linux` · `Computer Networking`
+- Collaborating with technical teams to align business requirements with ML solutions
 
 ---
 
-### 🧑‍💻 Development
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white"/>
-</p>
-
-`Python` · `FastAPI` · `Django` · `React` · `Git` · `GitHub` · `GitLab`
-
----
-
-### 🔄 DevOps & CI/CD
-
-<p>
-<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white"/>
-<img src="https://img.shields.io/badge/Argo%20CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white"/>
-<img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white"/>
-</p>
-
-`Jenkins` · `Argo CD` · `Helm` · `Prometheus` · `Grafana` · `CI/CD Pipelines` · `Monitoring`
-
----
-
-### 🎓 Core CS Foundations
-
-`Data Structures` · `Algorithms` · `OOP` · `Operating Systems` · `Computer Networks` · `Computer Architecture`
-
----
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 🛡️ BanglaGuard AI — Bengali Hate Speech Detection Using Transformers
+[![GitHub](https://img.shields.io/badge/View_on_GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/tajuar-akash-hub/BanglaGuard-AI-Bengali-Hate-Speech-Detection-Using-Transformers)
 
-### 📄 DocuMind AI — RAG Knowledge Assistant
-A **production-oriented RAG system** for intelligent PDF question-answering with **page-level citations**.
+**Tech:** `Python` `BanglaBERT` `XLM-R` `Tesseract OCR` `Hugging Face` `FastAPI` `Streamlit` `Docker` `AWS EC2`
 
-**Tech:** FastAPI · LangChain · FAISS · Streamlit · Docker
+- 🎯 Fine-tuned **BanglaBERT and XLM-R** on Bengali text collected via web scraping & Tesseract OCR — **~90% accuracy**
+- 🔌 FastAPI backend as a REST API + Streamlit frontend for interactive access
+- 🐳 Containerized with Docker, deployed on **AWS EC2** for scalable production use
 
-**Highlights:**
-- Semantic document retrieval
-- Question answering over private PDFs
-- Dockerized for reproducible deployment
-- End-to-end orchestrated with Docker Compose
+### 📄 DocuMind AI — Intelligent PDF Knowledge Assistant
+[![GitHub](https://img.shields.io/badge/View_on_GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/tajuar-akash-hub/RAG-Based-Pdf-to-query-using-FastAPI-and-LangChain)
 
-</td>
-<td width="50%" valign="top">
+**Tech:** `Python` `FastAPI` `LangChain` `FAISS` `Groq Llama-3.3-70B` `Docker` `AWS EC2`
 
-### 🛡️ Bengali Hate Speech Detection
-A **transformer-based NLP system** for detecting hate speech in Bengali and code-mixed variants.
+- 📚 Production-grade **RAG-based PDF knowledge assistant** — document ingestion, semantic retrieval, cited answers, and hallucination guardrails
 
-**Tech:** BanglaBERT · XLM-R · LoRA · SHAP · MLflow · DVC
+### 🎓 AscendEd — AI-Powered EdTech Platform
+[![GitHub](https://img.shields.io/badge/View_on_GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/tajuar-akash-hub/AscendEd---AI-EdTech-Platform-with-Gamified-Learning/tree/main)
 
-**Highlights:**
-- Fine-tuning with LoRA / PEFT
-- Explainability with SHAP
-- Full experiment tracking & model monitoring
+**Tech:** `FastAPI` `LangChain` `PostgreSQL` `pgvector` `Groq` `Gemini` `Celery` `Redis` `Docker`
 
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 🔒 Private ML Inference Infrastructure
-Exploring **secure deployment of ML models inside private AWS infrastructure** — no public internet exposure.
-
-**Tech & Concepts:** AWS VPC · Private Subnets · Transit Gateway · EC2 · Security Groups · Network Isolation · Private ML Inference
-
-</td>
-</tr>
-</table>
+- 🎥 AI-powered EdTech platform with **RAG-based Q&A** over videos and course books
+- 🏅 Gamification with streaks, leagues, pair challenges, and **AI-powered mock interviews**
 
 ---
 
-## 📊 GitHub Stats
+## 🏆 Achievements & Activities
+
+- 🥇 **Champion** — Comilla University IT Society Data Hackathon 2024
+- 🥉 **2nd Runner-Up** — Programming Hero AI Hackathon 2026
+- ⚖️ **Problem Setter & Judge** — MU CSE FEST 2026
+- 🚀 **Participant** — NASA Space Apps Challenge 2025
+- 💡 **Participant** — Brain Station 23 Hackathon 2025 *(Intent-based E-commerce Search Engine)*
+- 🎤 **Participant** — 2nd International Workshop on Computational Linguistics and Bangla Language Processing, CUET, Jan 2023
+- 💻 **Participant** — IUPC, Bangladesh Army International University of Science and Technology (BAIUST)
+- 👑 **Founding President** — CCN-UST Computer Club · Led a team of 8 members and organized technical workshops
+- 🗣️ **3rd Runner-up** — AUAP English Debate Competition, Philippines
+
+---
+
+## 📖 Publication
+
+> **Effective Health Care Insurance Fraud Detection and Interpretation: Integrating Machine Learning, Deep Learning, Language Models, and Explainable AI**
+> *(Ongoing)* — M. T. Akash, S. Alam, Y. Hasan
+
+---
+
+## 🎓 Education
+
+**BSc in Computer Science & Engineering** — CCN University of Science and Technology · `2022 – 2026`
+
+---
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=tajuar-akash-hub&show_icons=true&theme=tokyonight&count_private=true&include_all_commits=true&hide_border=true&title_color=36BCF7&icon_color=36BCF7"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tajuar-akash-hub&layout=compact&theme=tokyonight&hide_border=true&title_color=36BCF7&icon_color=36BCF7"/>
+### 📬 Let's Connect
 
-<br/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-004D99?style=for-the-badge)](https://tajuar-akash-portfolio.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mahir-tajuar-akash)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tajuar.akash@gmail.com)
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=tajuar-akash-hub&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tajuar-akash-hub&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph"/>
+**Mahir Tajuar Akash** · Machine Learning Engineer · Cumilla, Bangladesh
 
 </div>
-
----
-
-## 🎯 Current Focus
-
-```text
-                    Machine Learning Engineering
-                              │
-            ┌─────────────────┼─────────────────┐
-            │                 │                 │
-          MLOps           DataOps        Cloud Infrastructure
-            │                 │                 │
-      ┌─────┼─────┐      ┌─────┼─────┐     ┌─────┼─────┐
-      │     │     │      │     │     │     │     │     │
-   Deploy Track Monitor  Pipe  Feat  Data  K8s  Docker AWS
-      │     │     │      │     │     │     │     │     │
-      └─────┴─────┘      └─────┴─────┘     └─────┴─────┘
-                              │
-                       ML Platform
-                       Engineering
-                              │
-                    ┌─────────┴─────────┐
-                    │                   │
-                  CI/CD             Monitoring
-```
-
-> 🚀 **Goal:** Build ML systems that aren't just **accurate**, but also **deployable, reproducible, observable, scalable, and maintainable in production.**
-
----
-
-## 🎓 Teaching & Mentoring
-
-I have extensive experience as an **AI/ML educator and mentor**, having taught and guided learners across:
-
-- 🐍 Python Programming
-- 🧠 Machine Learning & Deep Learning
-- 📚 NLP, Transformers & LLMs
-- 🚀 Model Deployment (FastAPI, Docker)
-- ☁️ AWS & MLOps Fundamentals
-
-> My teaching philosophy: **master the fundamentals first, then connect them to real-world systems.**
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-<p>
-  <a href="https://github.com/tajuar-akash-hub"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://tajuar-akash-hub.github.io/My_portfolio/"><img src="https://img.shields.io/badge/Portfolio-FF69B4?style=for-the-badge&logo=icloud&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.facebook.com/tajuar.akash.programmer/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
-  <a href="mailto:tajuar.akash@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:0D1117&height=120&section=footer" alt="Footer"/>
-
-</div>
-
-<!-- Resources for the badges / animations above:
-     - Typing SVG: https://readme-typing-svg.herokuapp.com
-     - Profile views: https://komarev.com/ghpvc
-     - GitHub stats: https://github-readme-stats.vercel.app
-     - Streak stats: https://github-readme-streak-stats.herokuapp.com
-     - Activity graph: https://github-readme-activity-graph.vercel.app
-     - Snake animation: https://github.com/Platane/snk (run via GitHub Action)
--->
