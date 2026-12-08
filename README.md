@@ -127,7 +127,6 @@
 - 💡 **Participant** — Brain Station 23 Hackathon 2025 *(Intent-based E-commerce Search Engine)*
 - 🎤 **Participant** — 2nd International Workshop on Computational Linguistics and Bangla Language Processing, CUET, Jan 2023
 - 💻 **Participant** — IUPC, Bangladesh Army International University of Science and Technology (BAIUST)
-- 👑 **Founding President** — CCN-UST Computer Club · Led a team of 8 members and organized technical workshops
 - 🗣️ **3rd Runner-up** — AUAP English Debate Competition, Philippines
 
 ---
