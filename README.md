@@ -24,7 +24,6 @@
 > |---|---|
 > | 💼 **Now** | Machine Learning Engineer at **Poridhi.io** *(Aug 2026 – Present)* |
 > | 📍 **Based in** | Cumilla, Bangladesh |
-> | 🎓 **Degree** | BSc in Computer Science & Engineering — CCN University of Science and Technology *(2022 – 2026)* |
 > | 🏆 **Latest win** | Problem Setter & Judge — **MU CSE FEST 2026** |
 > | ⭐ **Best result** | ~90% accuracy — Bengali hate speech detection with BanglaBERT |
 > | ✉️ **Reach me** | tajuar.akash@gmail.com · +8801905293360 |
@@ -138,11 +137,6 @@
 > **Effective Health Care Insurance Fraud Detection and Interpretation: Integrating Machine Learning, Deep Learning, Language Models, and Explainable AI**
 > *(Ongoing)* — M. T. Akash, S. Alam, Y. Hasan
 
----
-
-## 🎓 Education
-
-**BSc in Computer Science & Engineering** — CCN University of Science and Technology · `2022 – 2026`
 
 ---
 
