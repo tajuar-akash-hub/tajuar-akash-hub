@@ -21,6 +21,8 @@
 <a href="https://leetcode.com/u/tajuar_akash/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
 <a href="https://www.facebook.com/tajuar.akash.programmer/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
 <a href="mailto:tajuar.akash@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://discord.gg/TVEeuAJ93h"><img src="https://img.shields.io/badge/Fit%20Together-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Fit Together Discord community"/></a>
+<a href="https://www.linkedin.com/company/brainbraze-tech/"><img src="https://img.shields.io/badge/BrainBraze%20Tech-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="BrainBraze Tech on LinkedIn"/></a>
 
 </div>
 
